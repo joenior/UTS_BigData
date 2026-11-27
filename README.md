@@ -46,7 +46,7 @@ Sesuaikan variabel konfigurasi pada **Sel 1** sebelum menjalankan notebook:
 | Variabel | Nilai di repositori | Fungsi |
 |---|---|---|
 | `KELOMPOK` | `"priasoto2"` | Harus sama dengan konfigurasi Master |
-| `NOMOR_WORKER` | `1` (Abil), `2` (Eggie) | Nomor urut Worker (`1`–`5`), harus unik per PC |
+| `NOMOR_WORKER` | `1` (Abil), `2` (Eggie), `3` (Richard) | Nomor urut Worker (`1`–`5`), harus unik per PC |
 | `MASTER_IP` | `"192.168.18.58"` | Alamat IP PC Master (broker Kafka) |
 
 ## Cara Menjalankan
@@ -80,6 +80,7 @@ RDD + DataFrame/SQL               foreachBatch -> CSV & HTML        Pembanding m
 | [Wikipedia_Realtime_Master_Steven.ipynb](Wikipedia_Realtime_Master_Steven.ipynb) | Master (PC Master) | Konfigurasi & topic Kafka (Sel 1), producer SSE & hash IP (Sel 2), uji *decoupling* (Sel 3), monitor Worker & snapshot (Sel 4–5), RDD & benchmark `reduceByKey`/`groupByKey`/`cache()` (Sel 6–8), DataFrame/SQL, deteksi lonjakan & `explain()` (Sel 9–10), Structured Streaming, checkpoint & dashboard/laporan HTML (Sel 11–13), shutdown (Sel 15) |
 | [Wikipedia_Realtime_Worker_Abil.ipynb](Wikipedia_Realtime_Worker_Abil.ipynb) | Worker 1 (`abilhaz-w1`) | Consumer kontrol Kafka, ekspor partisi JSONL sesuai offset Master, pemrosesan Spark RDD lokal (`local[2]`), benchmark lokal, pengiriman hasil parsial, serta fungsi diagnosa (`Sel 1–9`) |
 | [Wikipedia_Realtime_Worker_Eggie.ipynb](Wikipedia_Realtime_Worker_Eggie.ipynb) | Worker 2 (`Delta-w2`) | Konfigurasi Worker 2 dengan alur ekspor shard, Spark RDD lokal, benchmark, loop kontrol, dan diagnosa yang identik (`Sel 1–9`) |
+| [Wikipedia_Realtime_Worker_Richard.ipynb](Wikipedia_Realtime_Worker_Richard.ipynb) | Worker 3 (`ruin-w3`) | Konfigurasi Worker 3 dengan alur ekspor shard, Spark RDD lokal, benchmark, loop kontrol, dan diagnosa yang identik (`Sel 1–9`) |
 
 ## Hasil dan Laporan
 
@@ -97,3 +98,4 @@ Kelompok `priasoto2`:
 - **Steven** — [Wikipedia_Realtime_Master_Steven.ipynb](Wikipedia_Realtime_Master_Steven.ipynb)
 - **Abil** — [Wikipedia_Realtime_Worker_Abil.ipynb](Wikipedia_Realtime_Worker_Abil.ipynb)
 - **Eggie** — [Wikipedia_Realtime_Worker_Eggie.ipynb](Wikipedia_Realtime_Worker_Eggie.ipynb)
+- **Richard** — [Wikipedia_Realtime_Worker_Richard.ipynb](Wikipedia_Realtime_Worker_Richard.ipynb)
