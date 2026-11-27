@@ -1,0 +1,56 @@
+{
+  "label": "cluster",
+  "master": "spark://192.168.18.58:7077",
+  "default_parallelism": 6,
+  "durasi_parse": 113.284,
+  "durasi_2b": 54.67,
+  "bench_2c": {
+    "reduce": {
+      "detik": 15.649,
+      "shuffle_write": 8976,
+      "shuffle_read": 8976,
+      "stage": 2
+    },
+    "group": {
+      "detik": 14.855,
+      "shuffle_write": 9627,
+      "shuffle_read": 9627,
+      "stage": 2
+    }
+  },
+  "bench_2d": {
+    "tanpa_cache": 14.01,
+    "dengan_cache": 14.164,
+    "speedup": 0.99
+  },
+  "aksi": [
+    {
+      "action": "rdd.count()",
+      "job": 1,
+      "stage": 1,
+      "task": 16,
+      "detik": 6.709
+    },
+    {
+      "action": "reduceByKey manusia .collect()",
+      "job": 1,
+      "stage": 2,
+      "task": 32,
+      "detik": 14.925
+    },
+    {
+      "action": "halaman idwiki .takeOrdered(10)",
+      "job": 1,
+      "stage": 2,
+      "task": 32,
+      "detik": 16.726
+    },
+    {
+      "action": "kata idwiki .takeOrdered(15)",
+      "job": 1,
+      "stage": 2,
+      "task": 32,
+      "detik": 16.339
+    }
+  ]
+}

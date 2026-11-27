@@ -1,0 +1,81 @@
+{
+  "group": "priasoto2-decouple-efd9142f",
+  "commit_ok": true,
+  "durasi_fase": 20,
+  "jeda": 120,
+  "pesan_fase1": 425,
+  "pesan_fase2": 4394,
+  "duplikat": 2,
+  "duplikat_contoh": [
+    [
+      "fiwiki",
+      null
+    ],
+    [
+      "wikidatawiki",
+      null
+    ]
+  ],
+  "celah_maks": 0,
+  "pesan_hilang_terdeteksi": 0,
+  "pesan_masuk_selama_jeda": 3740,
+  "produser_selama_jeda": 3737,
+  "offset_partisi": [
+    {
+      "partisi": 0,
+      "offset_terakhir_fase1": 173,
+      "offset_pertama_fase2": 174,
+      "celah": 0,
+      "status": "LANJUT"
+    },
+    {
+      "partisi": 1,
+      "offset_terakhir_fase1": 24,
+      "offset_pertama_fase2": 25,
+      "celah": 0,
+      "status": "LANJUT"
+    },
+    {
+      "partisi": 2,
+      "offset_terakhir_fase1": 127,
+      "offset_pertama_fase2": 128,
+      "celah": 0,
+      "status": "LANJUT"
+    },
+    {
+      "partisi": 3,
+      "offset_terakhir_fase1": 1153,
+      "offset_pertama_fase2": 1154,
+      "celah": 0,
+      "status": "LANJUT"
+    },
+    {
+      "partisi": 4,
+      "offset_terakhir_fase1": 71,
+      "offset_pertama_fase2": 72,
+      "celah": 0,
+      "status": "LANJUT"
+    },
+    {
+      "partisi": 5,
+      "offset_terakhir_fase1": 909,
+      "offset_pertama_fase2": 910,
+      "celah": 0,
+      "status": "LANJUT"
+    },
+    {
+      "partisi": 6,
+      "offset_terakhir_fase1": 251,
+      "offset_pertama_fase2": 252,
+      "celah": 0,
+      "status": "LANJUT"
+    },
+    {
+      "partisi": 7,
+      "offset_terakhir_fase1": 16,
+      "offset_pertama_fase2": 17,
+      "celah": 0,
+      "status": "LANJUT"
+    }
+  ]
+}

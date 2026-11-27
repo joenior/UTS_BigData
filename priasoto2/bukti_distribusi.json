@@ -1,0 +1,559 @@
+{
+  "worker": [
+    "Delta-w2",
+    "abilhaz-w1",
+    "ruin-w3"
+  ],
+  "konsisten": {
+    "wiki": true,
+    "halaman_idwiki": true,
+    "kata_idwiki": false
+  },
+  "total_cocok": true,
+  "partisi_per_worker": {
+    "Delta-w2": [
+      5,
+      2,
+      1
+    ],
+    "abilhaz-w1": [
+      3
+    ],
+    "ruin-w3": [
+      6,
+      0,
+      7,
+      4
+    ]
+  },
+  "durasi_master_analisis_detik": 167.95,
+  "durasi_parse_detik": 113.28,
+  "durasi_2b_detik": 54.67,
+  "detik_worker_maks": 285.78,
+  "speedup_analisis": 0.59,
+  "durasi_wall_terdistribusi_detik": 2337.54,
+  "detik_proses_per_worker": {
+    "Delta-w2": 194.3,
+    "abilhaz-w1": 285.78,
+    "ruin-w3": 155.86
+  },
+  "bench": {
+    "Delta-w2": {
+      "reduce": {
+        "detik": 38.56,
+        "shuffle_write": 6114,
+        "shuffle_read": 6114,
+        "stage": 2
+      },
+      "group": {
+        "detik": 39.095,
+        "shuffle_write": 6524,
+        "shuffle_read": 6524,
+        "stage": 2
+      },
+      "hasil_identik": true,
+      "cache": {
+        "tanpa_cache": 38.027,
+        "dengan_cache": 38.289,
+        "speedup": 0.99
+      },
+      "aksi": [
+        {
+          "action": "rdd.count()",
+          "job": 1,
+          "stage": 1,
+          "task": 17,
+          "detik": 19.14,
+          "shuffle_write_MB": 0.0,
+          "shuffle_read_MB": 0.0
+        },
+        {
+          "action": "reduceByKey manusia .collect()",
+          "job": 1,
+          "stage": 2,
+          "task": 34,
+          "detik": 38.321,
+          "shuffle_write_MB": 0.006,
+          "shuffle_read_MB": 0.006
+        },
+        {
+          "action": "halaman idwiki .takeOrdered(10)",
+          "job": 1,
+          "stage": 2,
+          "task": 34,
+          "detik": 37.677,
+          "shuffle_write_MB": 0.001,
+          "shuffle_read_MB": 0.001
+        },
+        {
+          "action": "kata idwiki .takeOrdered(15)",
+          "job": 1,
+          "stage": 2,
+          "task": 34,
+          "detik": 38.147,
+          "shuffle_write_MB": 0.002,
+          "shuffle_read_MB": 0.002
+        }
+      ]
+    },
+    "abilhaz-w1": {
+      "reduce": {
+        "detik": 52.248,
+        "shuffle_write": 6852,
+        "shuffle_read": 6852,
+        "stage": 2
+      },
+      "group": {
+        "detik": 50.667,
+        "shuffle_write": 7322,
+        "shuffle_read": 7322,
+        "stage": 2
+      },
+      "hasil_identik": true,
+      "cache": {
+        "tanpa_cache": 48.702,
+        "dengan_cache": 52.148,
+        "speedup": 0.93
+      },
+      "aksi": [
+        {
+          "action": "rdd.count()",
+          "job": 1,
+          "stage": 1,
+          "task": 16,
+          "detik": 24.253,
+          "shuffle_write_MB": 0.0,
+          "shuffle_read_MB": 0.0
+        },
+        {
+          "action": "reduceByKey manusia .collect()",
+          "job": 1,
+          "stage": 2,
+          "task": 32,
+          "detik": 49.504,
+          "shuffle_write_MB": 0.007,
+          "shuffle_read_MB": 0.007
+        },
+        {
+          "action": "halaman idwiki .takeOrdered(10)",
+          "job": 1,
+          "stage": 2,
+          "task": 32,
+          "detik": 48.55,
+          "shuffle_write_MB": 0.0,
+          "shuffle_read_MB": 0.0
+        },
+        {
+          "action": "kata idwiki .takeOrdered(15)",
+          "job": 1,
+          "stage": 2,
+          "task": 32,
+          "detik": 49.258,
+          "shuffle_write_MB": 0.0,
+          "shuffle_read_MB": 0.0
+        }
+      ]
+    },
+    "ruin-w3": {
+      "reduce": {
+        "detik": 31.1,
+        "shuffle_write": 6540,
+        "shuffle_read": 6540,
+        "stage": 2
+      },
+      "group": {
+        "detik": 30.97,
+        "shuffle_write": 6992,
+        "shuffle_read": 6992,
+        "stage": 2
+      },
+      "hasil_identik": true,
+      "cache": {
+        "tanpa_cache": 30.577,
+        "dengan_cache": 30.992,
+        "speedup": 0.99
+      },
+      "aksi": [
+        {
+          "action": "rdd.count()",
+          "job": 1,
+          "stage": 1,
+          "task": 18,
+          "detik": 15.254,
+          "shuffle_write_MB": 0.0,
+          "shuffle_read_MB": 0.0
+        },
+        {
+          "action": "reduceByKey manusia .collect()",
+          "job": 1,
+          "stage": 2,
+          "task": 36,
+          "detik": 30.581,
+          "shuffle_write_MB": 0.007,
+          "shuffle_read_MB": 0.007
+        },
+        {
+          "action": "halaman idwiki .takeOrdered(10)",
+          "job": 1,
+          "stage": 2,
+          "task": 36,
+          "detik": 30.525,
+          "shuffle_write_MB": 0.0,
+          "shuffle_read_MB": 0.0
+        },
+        {
+          "action": "kata idwiki .takeOrdered(15)",
+          "job": 1,
+          "stage": 2,
+          "task": 36,
+          "detik": 30.604,
+          "shuffle_write_MB": 0.0,
+          "shuffle_read_MB": 0.0
+        }
+      ]
+    }
+  },
+  "meta": {
+    "Delta-w2": {
+      "run": "4c6c051d",
+      "worker": "Delta-w2",
+      "jenis": "meta",
+      "eid": "snap-4c6c051d",
+      "bench": {
+        "reduce": {
+          "detik": 38.56,
+          "shuffle_write": 6114,
+          "shuffle_read": 6114,
+          "stage": 2
+        },
+        "group": {
+          "detik": 39.095,
+          "shuffle_write": 6524,
+          "shuffle_read": 6524,
+          "stage": 2
+        },
+        "hasil_identik": true,
+        "cache": {
+          "tanpa_cache": 38.027,
+          "dengan_cache": 38.289,
+          "speedup": 0.99
+        },
+        "aksi": [
+          {
+            "action": "rdd.count()",
+            "job": 1,
+            "stage": 1,
+            "task": 17,
+            "detik": 19.14,
+            "shuffle_write_MB": 0.0,
+            "shuffle_read_MB": 0.0
+          },
+          {
+            "action": "reduceByKey manusia .collect()",
+            "job": 1,
+            "stage": 2,
+            "task": 34,
+            "detik": 38.321,
+            "shuffle_write_MB": 0.006,
+            "shuffle_read_MB": 0.006
+          },
+          {
+            "action": "halaman idwiki .takeOrdered(10)",
+            "job": 1,
+            "stage": 2,
+            "task": 34,
+            "detik": 37.677,
+            "shuffle_write_MB": 0.001,
+            "shuffle_read_MB": 0.001
+          },
+          {
+            "action": "kata idwiki .takeOrdered(15)",
+            "job": 1,
+            "stage": 2,
+            "task": 34,
+            "detik": 38.147,
+            "shuffle_write_MB": 0.002,
+            "shuffle_read_MB": 0.002
+          }
+        ]
+      },
+      "baris": 1449,
+      "rusak": 0,
+      "partisi": 17,
+      "distribusi": [
+        81,
+        97,
+        99,
+        51,
+        85,
+        91,
+        86,
+        89,
+        87,
+        93,
+        92,
+        88,
+        88,
+        90,
+        91,
+        91,
+        50
+      ],
+      "detik_ekspor": 0.63,
+      "detik_analisis": 194.3,
+      "detik_benchmark": 430.08,
+      "detik_proses": 624.38,
+      "detik_total": 628.56,
+      "gambar": "output\\priasoto2\\worker_w2.png",
+      "resource_ekspor": {
+        "psutil": true,
+        "durasi": 0.651,
+        "cpu_sistem_rata": 0.0,
+        "cpu_sistem_maks": 0.0,
+        "cpu_proses_core": 0.12,
+        "ram_proses_maks_mb": 500.3,
+        "ram_sistem_maks_persen": 69.7,
+        "net_tx_mb": 0.004,
+        "net_rx_mb": 0.518,
+        "disk_tulis_mb": 0.078,
+        "jumlah_sampel": 1
+      },
+      "n_manusia": 441,
+      "target": 1449,
+      "pesan_ekspor": 1449,
+      "kurang": {},
+      "partisi_tugas": [
+        5,
+        2,
+        1
+      ]
+    },
+    "abilhaz-w1": {
+      "run": "4c6c051d",
+      "worker": "abilhaz-w1",
+      "jenis": "meta",
+      "eid": "snap-4c6c051d",
+      "bench": {
+        "reduce": {
+          "detik": 52.248,
+          "shuffle_write": 6852,
+          "shuffle_read": 6852,
+          "stage": 2
+        },
+        "group": {
+          "detik": 50.667,
+          "shuffle_write": 7322,
+          "shuffle_read": 7322,
+          "stage": 2
+        },
+        "hasil_identik": true,
+        "cache": {
+          "tanpa_cache": 48.702,
+          "dengan_cache": 52.148,
+          "speedup": 0.93
+        },
+        "aksi": [
+          {
+            "action": "rdd.count()",
+            "job": 1,
+            "stage": 1,
+            "task": 16,
+            "detik": 24.253,
+            "shuffle_write_MB": 0.0,
+            "shuffle_read_MB": 0.0
+          },
+          {
+            "action": "reduceByKey manusia .collect()",
+            "job": 1,
+            "stage": 2,
+            "task": 32,
+            "detik": 49.504,
+            "shuffle_write_MB": 0.007,
+            "shuffle_read_MB": 0.007
+          },
+          {
+            "action": "halaman idwiki .takeOrdered(10)",
+            "job": 1,
+            "stage": 2,
+            "task": 32,
+            "detik": 48.55,
+            "shuffle_write_MB": 0.0,
+            "shuffle_read_MB": 0.0
+          },
+          {
+            "action": "kata idwiki .takeOrdered(15)",
+            "job": 1,
+            "stage": 2,
+            "task": 32,
+            "detik": 49.258,
+            "shuffle_write_MB": 0.0,
+            "shuffle_read_MB": 0.0
+          }
+        ]
+      },
+      "baris": 4210,
+      "rusak": 0,
+      "partisi": 16,
+      "distribusi": [
+        264,
+        267,
+        255,
+        258,
+        259,
+        264,
+        266,
+        265,
+        260,
+        269,
+        267,
+        266,
+        260,
+        260,
+        267,
+        263
+      ],
+      "detik_ekspor": 0.73,
+      "detik_analisis": 285.78,
+      "detik_benchmark": 500.43,
+      "detik_proses": 786.21,
+      "detik_total": 793.57,
+      "gambar": "output\\priasoto2\\worker_w1.png",
+      "resource_ekspor": {
+        "psutil": true,
+        "durasi": 0.791,
+        "cpu_sistem_rata": 0.0,
+        "cpu_sistem_maks": 0.0,
+        "cpu_proses_core": 0.16,
+        "ram_proses_maks_mb": 53.7,
+        "ram_sistem_maks_persen": 85.8,
+        "net_tx_mb": 0.021,
+        "net_rx_mb": 1.373,
+        "disk_tulis_mb": 0.135,
+        "jumlah_sampel": 1
+      },
+      "n_manusia": 1378,
+      "target": 4210,
+      "pesan_ekspor": 4210,
+      "kurang": {},
+      "partisi_tugas": [
+        3
+      ]
+    },
+    "ruin-w3": {
+      "run": "4c6c051d",
+      "worker": "ruin-w3",
+      "jenis": "meta",
+      "eid": "snap-4c6c051d",
+      "bench": {
+        "reduce": {
+          "detik": 31.1,
+          "shuffle_write": 6540,
+          "shuffle_read": 6540,
+          "stage": 2
+        },
+        "group": {
+          "detik": 30.97,
+          "shuffle_write": 6992,
+          "shuffle_read": 6992,
+          "stage": 2
+        },
+        "hasil_identik": true,
+        "cache": {
+          "tanpa_cache": 30.577,
+          "dengan_cache": 30.992,
+          "speedup": 0.99
+        },
+        "aksi": [
+          {
+            "action": "rdd.count()",
+            "job": 1,
+            "stage": 1,
+            "task": 18,
+            "detik": 15.254,
+            "shuffle_write_MB": 0.0,
+            "shuffle_read_MB": 0.0
+          },
+          {
+            "action": "reduceByKey manusia .collect()",
+            "job": 1,
+            "stage": 2,
+            "task": 36,
+            "detik": 30.581,
+            "shuffle_write_MB": 0.007,
+            "shuffle_read_MB": 0.007
+          },
+          {
+            "action": "halaman idwiki .takeOrdered(10)",
+            "job": 1,
+            "stage": 2,
+            "task": 36,
+            "detik": 30.525,
+            "shuffle_write_MB": 0.0,
+            "shuffle_read_MB": 0.0
+          },
+          {
+            "action": "kata idwiki .takeOrdered(15)",
+            "job": 1,
+            "stage": 2,
+            "task": 36,
+            "detik": 30.604,
+            "shuffle_write_MB": 0.0,
+            "shuffle_read_MB": 0.0
+          }
+        ]
+      },
+      "baris": 1474,
+      "rusak": 0,
+      "partisi": 18,
+      "distribusi": [
+        87,
+        87,
+        92,
+        93,
+        94,
+        25,
+        94,
+        67,
+        87,
+        89,
+        87,
+        87,
+        87,
+        87,
+        18,
+        109,
+        99,
+        85
+      ],
+      "detik_ekspor": 0.33,
+      "detik_analisis": 155.86,
+      "detik_benchmark": 363.49,
+      "detik_proses": 519.35,
+      "detik_total": 524.78,
+      "gambar": "output\\priasoto2\\worker_w3.png",
+      "resource_ekspor": {
+        "psutil": true,
+        "durasi": 0.348,
+        "cpu_sistem_rata": 2.8,
+        "cpu_sistem_maks": 2.8,
+        "cpu_proses_core": 0.18,
+        "ram_proses_maks_mb": 227.5,
+        "ram_sistem_maks_persen": 77.8,
+        "net_tx_mb": 0.008,
+        "net_rx_mb": 0.599,
+        "disk_tulis_mb": 0.328,
+        "jumlah_sampel": 0
+      },
+      "n_manusia": 292,
+      "target": 1474,
+      "pesan_ekspor": 1474,
+      "kurang": {},
+      "partisi_tugas": [
+        6,
+        0,
+        7,
+        4
+      ]
+    }
+  }
+}

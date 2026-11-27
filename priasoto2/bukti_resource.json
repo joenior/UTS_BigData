@@ -1,0 +1,15 @@
+{
+  "ekspor_master": {
+    "psutil": true,
+    "durasi": 0.114,
+    "cpu_sistem_rata": 25.0,
+    "cpu_sistem_maks": 25.0,
+    "cpu_proses_core": 1.1,
+    "ram_proses_maks_mb": 141.8,
+    "ram_sistem_maks_persen": 73.6,
+    "net_tx_mb": 0.0,
+    "net_rx_mb": 0.006,
+    "disk_tulis_mb": 2.187,
+    "jumlah_sampel": 0
+  }
+}

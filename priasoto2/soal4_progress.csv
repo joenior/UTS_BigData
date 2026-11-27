@@ -1,0 +1,6 @@
+label,batch,input_rows_total,input_rate_rata,proses_rate_rata,batch_detik_rata,batch_detik_maks
+10s,9,44955.0,456.6,1374.52,3.75,5.97
+10s-restart,9,44963.0,463.36,1242.36,4.49,7.96
+30s,7,34965.0,240.97,1412.67,3.7,5.96
+10s-live,0,,,,,
+30s-live,0,,,,,

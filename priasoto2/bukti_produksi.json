@@ -1,0 +1,86 @@
+{
+  "run": "efd9142f",
+  "durasi_detik": 6273.5,
+  "pesan_topic": 200129,
+  "pesan_produser": 200127,
+  "laju_pesan_per_detik": 31.9,
+  "galat": 0,
+  "rusak": 0,
+  "reconnect": 0,
+  "bytes": 81516821,
+  "per_partisi": [
+    {
+      "partisi": 0,
+      "offset_awal": 0,
+      "offset_akhir": 12250,
+      "pesan_run_ini": 12250,
+      "terkirim_produser": 12250
+    },
+    {
+      "partisi": 1,
+      "offset_awal": 0,
+      "offset_akhir": 1840,
+      "pesan_run_ini": 1840,
+      "terkirim_produser": 1840
+    },
+    {
+      "partisi": 2,
+      "offset_awal": 0,
+      "offset_akhir": 6870,
+      "pesan_run_ini": 6870,
+      "terkirim_produser": 6870
+    },
+    {
+      "partisi": 3,
+      "offset_awal": 0,
+      "offset_akhir": 101765,
+      "pesan_run_ini": 101765,
+      "terkirim_produser": 101765
+    },
+    {
+      "partisi": 4,
+      "offset_awal": 0,
+      "offset_akhir": 5561,
+      "pesan_run_ini": 5561,
+      "terkirim_produser": 5559
+    },
+    {
+      "partisi": 5,
+      "offset_awal": 0,
+      "offset_akhir": 51608,
+      "pesan_run_ini": 51608,
+      "terkirim_produser": 51608
+    },
+    {
+      "partisi": 6,
+      "offset_awal": 0,
+      "offset_akhir": 17036,
+      "pesan_run_ini": 17036,
+      "terkirim_produser": 17036
+    },
+    {
+      "partisi": 7,
+      "offset_awal": 0,
+      "offset_akhir": 3199,
+      "pesan_run_ini": 3199,
+      "terkirim_produser": 3199
+    }
+  ],
+  "per_wiki_top": {
+    "commonswiki": 60951,
+    "enwiki": 41661,
+    "wikidatawiki": 29455,
+    "zhwikisource": 11658,
+    "arwiki": 5397,
+    "bnwiktionary": 4125,
+    "ruwiki": 3026,
+    "zhwiki": 2915,
+    "frwiki": 2904,
+    "dewiki": 2365,
+    "ruwiktionary": 1962,
+    "cebwiki": 1932,
+    "shnwiktionary": 1924,
+    "enwiktionary": 1626,
+    "urwiki": 1478
+  }
+}

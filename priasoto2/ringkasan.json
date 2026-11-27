@@ -1,0 +1,57 @@
+{
+  "run": "4c6c051d",
+  "kelompok": "priasoto2",
+  "worker_efektif": 3,
+  "produksi": null,
+  "decoupling": null,
+  "konsisten_rdd_worker": {
+    "wiki": true,
+    "halaman_idwiki": true,
+    "kata_idwiki": false
+  },
+  "konsisten_rdd_sql": true,
+  "k_spike": 3,
+  "jumlah_lonjakan": 35,
+  "restart": {
+    "offset_akhir_run1": {
+      "0": 17855,
+      "1": 2798,
+      "2": 9810,
+      "3": 143013,
+      "4": 7902,
+      "5": 68000,
+      "6": 23148,
+      "7": 5892
+    },
+    "offset_awal_run2": {
+      "0": 17855,
+      "1": 2798,
+      "2": 9810,
+      "3": 143013,
+      "4": 7902,
+      "5": 68000,
+      "6": 23148,
+      "7": 5892
+    },
+    "offset_lanjut_tanpa_celah": true,
+    "offset_delta_run1": 44955,
+    "offset_delta_run2": 44963,
+    "input_rows_run1": 44955,
+    "input_rows_run2": 44963,
+    "baris_sebelum": 1440,
+    "baris_sesudah": 2859,
+    "baris_overlap": 1440,
+    "baris_hilang": 0,
+    "baris_unik": 2859,
+    "tanpa_duplikat_sink_key": true,
+    "hitung_berubah_setelah_restart": true,
+    "error_restart": null,
+    "verifikasi_vs_batch": {
+      "total_referensi": 42528,
+      "total_streaming": 42528,
+      "jendela_berbeda": 0,
+      "jendela_ganda": 0,
+      "jendela_kurang": 0
+    }
+  }
+}
