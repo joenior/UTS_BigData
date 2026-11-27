@@ -81,6 +81,15 @@ RDD + DataFrame/SQL               foreachBatch -> CSV & HTML        Pembanding m
 | [Wikipedia_Realtime_Worker_Abil.ipynb](Wikipedia_Realtime_Worker_Abil.ipynb) | Worker 1 (`abilhaz-w1`) | Consumer kontrol Kafka, ekspor partisi JSONL sesuai offset Master, pemrosesan Spark RDD lokal (`local[2]`), benchmark lokal, pengiriman hasil parsial, serta fungsi diagnosa (`Sel 1–9`) |
 | [Wikipedia_Realtime_Worker_Eggie.ipynb](Wikipedia_Realtime_Worker_Eggie.ipynb) | Worker 2 (`Delta-w2`) | Konfigurasi Worker 2 dengan alur ekspor shard, Spark RDD lokal, benchmark, loop kontrol, dan diagnosa yang identik (`Sel 1–9`) |
 
+## Hasil dan Laporan
+
+Artefak keluaran eksekusi kelompok `priasoto2` tersimpan di folder [priasoto2/](priasoto2/):
+
+- **Laporan HTML (GitHub Pages):** [laporan_priasoto2.html](https://joenior.github.io/UTS_BigData/priasoto2/laporan_priasoto2.html)
+- **Dashboard Streaming (GitHub Pages):** [dashboard.html](https://joenior.github.io/UTS_BigData/priasoto2/dashboard.html)
+- **Ringkasan & Bukti JSON:** [ringkasan.json](priasoto2/ringkasan.json), `bukti_produksi.json`, `bukti_decoupling.json`, `bukti_distribusi.json`, `bukti_2_cluster.json`, `bukti_resource.json`
+- **Data & Grafik:** hasil kueri CSV (`soal3_*.csv`, `soal4_progress*.csv`), snapshot JSONL ([priasoto2/snapshot/](priasoto2/snapshot/)), dan grafik PNG ([priasoto2/gambar/](priasoto2/gambar/))
+
 ## Kontributor
 
 Kelompok `priasoto2`:
